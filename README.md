@@ -1,16 +1,56 @@
-## Hi there 👋
+# Hi 👋 I'm Siva Reddy
 
-<!--
-**sivareddi654/sivareddi654** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 MCA Student  
+💻 Aspiring Software Engineer  
+🌱 Currently Learning MERN Stack, Java & DSA  
+🚀 Interested in Software Development Jobs
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 👨‍💻 About Me
+- 🎓 MCA Student
+- 💻 Passionate about Web Development
+- 📚 Learning Data Structures & Algorithms
+- 🔥 Interested in Full Stack Development
+
+---
+
+## 🛠 Skills
+### Programming Languages
+- Java
+- Python
+- JavaScript
+
+### Web Development
+- HTML
+- CSS
+- JavaScript
+- Node.js
+- React.js (Learning)
+
+### Tools
+- Git
+- GitHub
+- VS Code
+
+---
+
+## 🚀 Projects
+✅ ApexPlanet Internship Projects  
+✅ Web Development Projects  
+✅ Java Mini Projects  
+✅ Portfolio Website
+
+---
+
+## 📈 GitHub Stats
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=sivareddi654&show_icons=true)
+
+---
+
+## 📫 Connect With Me
+🔗 LinkedIn:https://www.linkedin.com/in
+
+/medapati-sivareddi
+
+⭐ Thanks for visiting my profile!
